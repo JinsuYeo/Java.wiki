@@ -22,6 +22,11 @@
   * 참고2) Add to index란? Working tree에 있는 변경, 수정한 파일 중 commit할 파일을 선택하는 작업이 바로 Add to index or 스테이징이라 표현하는 작업임. (참고) https://backlog.com/git-tutorial/kr/intro/intro1_4.html)   
   * 참고3) eclipse에서 Git 사용하기: https://javafactory.tistory.com/1473.  
    
+### 구구단 프로젝트 만들기
+* 구구단 프로젝트 따라 or 힌트만 보고 만들면서 자바의 기본 문법과 이클립스 사용법을 익힘.
+  * 변수, 기본 타입, 배열, 입출력, 조건문, 반복문, 메서드, 클래스 등.
+https://github.com/JinsuYeo/Java/commits/main/Java-Playground/Gugudan
+
 ### Java Project 만들어보면서 생각한 것들.
 1. name hiding은 C, C++의 특징인 듯. Java는 블록 안에서 블록 밖에서 이미 선언된 동일한 변수 이름 사용 불가능함.
 ```
