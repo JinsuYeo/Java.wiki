@@ -2,16 +2,16 @@
    
 ## 자바 플레이 그라운드   
 
-* Github Wiki 작성법 및 Github commit의 필요성.
+### Github Wiki 작성법 및 Github commit의 필요성.
   * markdown 작성법, eclipse와 Github 연결 방법 등. 
 
-* eclipse Java project.  
+### eclipse Java project.  
 1. cmd + N 으로 new project 만들 수 있음.   
 2. java project 검색하여 create.   
 3. 다시 cmd + N, class 검색하여 class 생성.
 4. cmd + F11 로 Debug.
    
-* eclipse로 Git 사용하는 방법.   
+### eclipse로 Git 사용하는 방법.   
 1. Project 우클릭, team에서 share project 클릭.
 2. Repository 위치 지정(create or use).
 3. 다시 team에서 Add to index 클릭.
@@ -22,7 +22,7 @@
   * 참고2) Add to index란? Working tree에 있는 변경, 수정한 파일 중 commit할 파일을 선택하는 작업이 바로 Add to index or 스테이징이라 표현하는 작업임. (참고) https://backlog.com/git-tutorial/kr/intro/intro1_4.html)   
   * 참고3) eclipse에서 Git 사용하기: https://javafactory.tistory.com/1473.  
    
-* Java Project 만들어보면서 생각한 것들.
+### Java Project 만들어보면서 생각한 것들.
 1. name hiding은 C, C++의 특징인 듯. Java는 블록 안에서 블록 밖에서 이미 선언된 동일한 변수 이름 사용 불가능함.
 ```
 // ex)
