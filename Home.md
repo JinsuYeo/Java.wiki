@@ -24,7 +24,7 @@
    
 ### 구구단 프로젝트 만들기
 * 구구단 프로젝트 따라 or 힌트만 보고 만들면서 자바의 기본 문법과 이클립스 사용법을 익힘.
-  * 변수, 기본 타입, 배열, 입출력, 조건문, 반복문, 메서드, 클래스 등.
+  * 변수, 기본 타입, 배열, 입출력, 조건문, 반복문, 메서드, 클래스 등.   
 https://github.com/JinsuYeo/Java/commits/main/Java-Playground/Gugudan
 
 ### Java Project 만들어보면서 생각한 것들.
