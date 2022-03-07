@@ -1,8 +1,7 @@
 # JAVA Study
 * 자바 공부하면서 새롭게 배운 것들 정리
    
-## 자바 플레이 그라운드   
-[자바 플레이 그라운드]()
+## [자바 플레이 그라운드](https://github.com/JinsuYeo/Java/wiki/%EC%9E%90%EB%B0%94-%ED%94%8C%EB%A0%88%EC%9D%B4%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C)
 
 ## 자바의 정석   
 [자바의 정석]()
